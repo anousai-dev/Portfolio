@@ -2,63 +2,77 @@
 
 
 /* Light mode */
-:root{
-    --primary:#f97316;
-    --secondary:#f59e0b;
-    --accent:#fbbf24;
+:root {
+    --primary: #f97316;
+    --secondary: #f59e0b;
+    --accent: #fbbf24;
 
-    --background:#f3f4f6;
-    --surface:#f9fafb;
-    --card:#ffffff;
+    --background: #f3f4f6;
+    --surface: #f9fafb;
+    --card: #ffffff;
 
-    --border:#e5e7eb;
-    --placeholder:#9ca3af;
+    --border: #e5e7eb;
+    --placeholder: #9ca3af;
 
-    --body:#4b5563;
-    --heading:#1f2937;
+    --body: #4b5563;
+    --heading: #1f2937;
 }
 
 /* Dark Mode */
 .dark {
-    --primary:#fb923c;
-    --secondary:#f59e0b;
-    --accent:#fbbf24;
-    
-    --background:#111827;
-    --surface:#374151;
-    --card:#1F2937;
+    --primary: #fb923c;
+    --secondary: #f59e0b;
+    --accent: #fbbf24;
 
-    --border:#374151;
+    --background: #111827;
+    --surface: #374151;
+    --card: #1F2937;
+
+    --border: #374151;
     --placeholder: #9ca3af;
 
     --body: #d1d5db;
     --heading: #f9fafb;
 }
 
-@theme inline{
+@theme inline {
 
-    --color-primary:var(--primary);
-    --color-secondary:var(--secondary);
-    --color-accent:var(--accent);
+    --color-primary: var(--primary);
+    --color-secondary: var(--secondary);
+    --color-accent: var(--accent);
+   
+    --color-background: var(--background);
+    --color-surface: var(--surface);
+    --color-card: var(--card);
 
-    --color-background:var(--background);
-    --color-surface:var(--surface);
-    --color-card:var(--card);
+    --color-border: var(--border);
+    --color-placeholder: var(--placeholder);
 
-    --color-border:var(--border);
-    --color-placeholder:var(--placeholder);
-    
-    --color-body:var(--body);
-    --color-heading:var(--heading);
+    --color-body: var(--body);
+    --color-heading: var(--heading);
 
 }
 
 
+
+@layer components {
+    .container {
+        @apply mx-auto w-full max-w-7xl px-8;
+    }
+}
+
+
 @layer base {
-    body{
+    body {
         @apply bg-background text-body;
     }
-    h1,h2,h3,h4,h5,h6{
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
         @apply text-heading;
     }
 }

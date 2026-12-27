@@ -19,8 +19,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${poppine.className} h-full antialiased`}
     >
-      <Navbar/>
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="container min-h-screen flex flex-col">
+        <Navbar/>
+        {children}
+      </body>
     </html>
   );
 }
