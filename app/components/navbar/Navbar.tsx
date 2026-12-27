@@ -3,11 +3,12 @@
 import { useEffect, useState } from "react"
 import { Code } from "lucide-react"
 import Logo from "./Logo"
+import Link from "next/link"
 const navLink = [
     { href: "#home", lable: "Home" },
-    { href: "#about", lable: "about" },
-    { href: "#skills", lable: "skills" },
-    { href: "#projects", lable: "projects" },
+    { href: "#about", lable: "About" },
+    { href: "#skills", lable: "Skills" },
+    { href: "#projects", lable: "Projects" },
 
 ]
 
@@ -29,16 +30,20 @@ const Navbar = () => {
         <nav className={`fixed top-0 left-0 w-full z-30 transition-all duration-300 ${scrolled ? "border-accent" : "border-none"}`}>
             <div className={`rounded-full shadow-[0px_3px_15px_#0003] w-[80%] lg:w-[75%] mx-auto h-16 flex items-center justify-between mt-5`}>
                 {/* Logo Icon */}
-                <Logo/>
-                <ul className={`flex items-center justify-center gap-10 lg:gap-16 `}>
-                        {
-                            navLink.map((e, i) => (
-                                <li key={i} >
+                <Logo />
+                {/* Menu */}
+                <ul className={`flex items-center justify-center gap-2`}>
+                    {
+                        navLink.map((e, i) => (
+                            <li key={i}>
+                                <Link href={e.href} className="rounded-full px-6 py-2 cursor-pointer font-medium hover:text-primary hover:bg-orange-100 transition-all hover:scale-110">
                                     {e.lable}
-                                </li>
-                                
-                            ))
-                        }
+                                </Link>
+                            </li>
+
+
+                        ))
+                    }
 
                 </ul>
                 <div>Th,darkmode,hire</div>
