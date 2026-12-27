@@ -3,7 +3,9 @@
 import { useEffect, useState } from "react"
 import { Code } from "lucide-react"
 import Logo from "./Logo"
+import { Download as IconDownload }  from "lucide-react";
 import Link from "next/link"
+import LinkButton from "@/app/ui/LinkButton"
 const navLink = [
     { href: "#home", lable: "Home" },
     { href: "#about", lable: "About" },
@@ -40,13 +42,12 @@ const Navbar = () => {
                                     {e.lable}
                                 </Link>
                             </li>
-
-
                         ))
                     }
-
                 </ul>
-                <div>Th,darkmode,hire</div>
+                <div className="flex justify-center items-center">
+                    <LinkButton icon={IconDownload} iconPosition="left" text="Download CV" href="/documents/cv.pdf" variant="outline" download/>
+                </div>
             </div>
 
         </nav>
