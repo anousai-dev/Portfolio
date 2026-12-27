@@ -2,11 +2,11 @@ import Link from "next/link";
 import { LinkButtonProps } from "../Type/ui/button.type";
 
 const LinkButtons = ({ href, text, icon: Icon, iconPosition, rounded, download = false, variant="primary" }: LinkButtonProps) => {
-    const baseStyle = `relative px-4 py-2 font-medium text-[15px] ${rounded ? "rounded-full" : "rounded-lg"} inline-flex items-center justify-center gap-2 overflow-hidden text-primary border-none trasition-all duration-300 hover:scale-[1.03] active:scale-[0.98]`
+    const baseStyle = `relative px-4 py-2 font-medium text-[15px] ${rounded ? "rounded-full" : "rounded-lg"} inline-flex items-center justify-center gap-2 overflow-hidden text-primary border trasition-all duration-300 hover:scale-[1.03] active:scale-[0.98]`
 
     const variants = {
         primary: `bg-linear-to-r from-orange-500 to-amber-500 text-white shadow-orange-500/40 shadow-[3px_5px_15px]`,
-        outline: `bg-transparent text-primary border-primary hover:text-white hover:border-primary hover:bg-primary`
+        outline: `bg-transparent text-primary border-primary hover:text-white hover:border-primary hover:bg-primary `
     }
     
     return (

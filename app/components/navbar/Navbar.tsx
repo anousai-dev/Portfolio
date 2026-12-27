@@ -45,10 +45,10 @@ const Navbar = () => {
                     }
                 </ul>
                 <div className="flex justify-center items-center gap-2">
-                    <button className="w-9 h-9 flex items-center justify-center rounded-full bg-surface/50 dark:bg-surface text-body  hover:bg-orange-300/20 dark:hover:bg-orange-900/20 hover:text-primary transition-all text-xs font-bold cursor-pointer">TH</button>
-                    <button className="w-9 h-9 flex items-center justify-center rounded-full bg-surface/50 dark:bg-surface text-body  hover:bg-orange-300/20 dark:hover:bg-orange-900/20 hover:text-primary transition-all text-xs font-bold cursor-pointer">Mode</button>
+                    <button className="btn-iconTogle">TH</button>
+                    <button className="btn-iconTogle">Mode</button>
                     <div>
-                        <LinkButtons href="#" text="Hire Me" variant="primary" icon={Mail} iconPosition="left" rounded/>
+                        <LinkButtons href="#" text="Hire Me" variant="outline" icon={Mail} iconPosition="left" rounded/>
                     </div>
                 </div>
             </div>
