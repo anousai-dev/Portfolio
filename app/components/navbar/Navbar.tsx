@@ -5,7 +5,7 @@ import { Code } from "lucide-react"
 import Logo from "./Logo"
 import { Download as IconDownload }  from "lucide-react";
 import Link from "next/link"
-import LinkButton from "@/app/ui/LinkButton"
+import LinkButtons from "@/app/ui/LinkButtons"
 const navLink = [
     { href: "#home", lable: "Home" },
     { href: "#about", lable: "About" },
@@ -46,7 +46,7 @@ const Navbar = () => {
                     }
                 </ul>
                 <div className="flex justify-center items-center">
-                    <LinkButton icon={IconDownload} iconPosition="left" text="Download CV" href="/documents/cv.pdf" variant="outline" download/>
+                    <LinkButtons icon={IconDownload} iconPosition="left" text="Download CV" href="/documents/cv.pdf" variant="outline" download/>
                 </div>
             </div>
 
