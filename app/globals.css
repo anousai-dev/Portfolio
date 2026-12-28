@@ -5,6 +5,7 @@
 /* Light mode */
 :root {
     --primary: var(--color-orange-500);
+    --primary-dark:var(--color-orange-600);
     --accent: #fbbf24;
 
     --background: #f3f4f6;
@@ -22,6 +23,7 @@
 /* Dark Mode */
 .dark {
     --primary: var(--color-amber-400);
+    --primary-dark:var(--color-amber-400);
     --accent: #fbbf24;
 
     --background: #111827;
@@ -39,7 +41,7 @@
 @theme inline {
 
     --color-primary: var(--primary);
-    --color-secondary: var(--secondary);
+    --color-primary-dark: var(--primary-dark);
     --color-accent: var(--accent);
    
     --color-background: var(--background);
