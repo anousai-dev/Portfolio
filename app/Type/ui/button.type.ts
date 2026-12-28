@@ -11,15 +11,20 @@ interface IconProps {
     iconPosition?: "left" | "right"
 }
 
+interface StyleCss {
+    customStyle?:string;
+    rounded?:boolean;
+}
+
+
 type ButtonVariant =  "primary" | "outline"
 
 
 
 // Export__________________________________________________________
 
-export interface LinkButtonProps extends DownloadProps,IconProps{
+export interface LinkButtonProps extends DownloadProps,IconProps,StyleCss{
     href:string;
     text:string;
-    rounded?:boolean;
-    variant:ButtonVariant
+    variant:ButtonVariant;
 }
