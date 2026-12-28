@@ -21,6 +21,7 @@ const Navbar = () => {
 
     const [scrolled, setScrolled] = useState(false)
     const [navMenu, setNavMenu] = useState(false)
+    const [darkMode,setDarkMode] =useState(false)
 
     useEffect(() => {
         const headlescroll = () => {
@@ -31,6 +32,10 @@ const Navbar = () => {
 
         return () => window.removeEventListener("scroll", headlescroll)
     }, [])
+
+    useEffect(()=>{
+        document.documentElement.classList.toggle("dark",darkMode)
+    },[darkMode])
 
 
     return (
@@ -55,7 +60,7 @@ const Navbar = () => {
                         {/* TH mode and DarkMode */}
                         <div className="flex justify-center items-center gap-2 max-w-[59%]">
                             <button className="btn-iconTogle">TH</button>
-                            <button className="btn-iconTogle">Mode</button>
+                            <button className="btn-iconTogle" onClick={()=>setDarkMode(!darkMode)}>Mode</button>
                             {/* Button Link Hire me */}
                             <div className="hidden md:block">
                                 <LinkButtons href="#" text="Hire Me" variant="primary" icon={Mail} iconPosition="left" rounded />
