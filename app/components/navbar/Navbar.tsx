@@ -36,7 +36,7 @@ const Navbar = () => {
     return (
         <>
             <nav className={`fixed top-0 left-0 w-full z-30 justify-center pt-4 sm:pt-5 px-2 select-none`}>
-                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-[90%] lg:w-[80%] mx-auto dark:border ${scrolled ? "border-accent" : "bg-white dark:bg-background/60 border-border/40 backdrop-blur-md shadow-lg"}`}>
+                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-[90%] lg:w-[80%] mx-auto dark:border ${scrolled ? "border-accent" : "bg-white dark:bg-background/60 border-border/60 backdrop-blur-md shadow-lg"}`}>
                     <div className="flex justify-between items-center px-4 lg:px-6 py-3">
                         {/* Logo Icon */}
                         <Logo />
@@ -45,7 +45,7 @@ const Navbar = () => {
                             {
                                 navLink.map((e, i) => (
                                     <li key={i}>
-                                        <Link href={e.href} className="rounded-full px-6 lg:px-6 py-2 cursor-pointer font-medium hover:text-primary  hover:bg-orange-300/20 dark:hover:bg-orange-900/20 transition-all hover:scale-110 hidden lg:block">
+                                        <Link href={e.href} className="rounded-full px-6 lg:px-6 py-2 cursor-pointer font-medium hover:text-primary  hover:bg-surface/20 transition-all hover:scale-110 hidden lg:block">
                                             {e.lable}
                                         </Link>
                                     </li>
