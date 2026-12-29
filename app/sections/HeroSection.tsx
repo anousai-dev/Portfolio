@@ -29,7 +29,7 @@ const HeroSection = () => {
                         </h3>
                     </div>
                     {/* Discription */}
-                    <div className="text-body/80 max-w-xl leading-relaxed">
+                    <div className="text-body/80 max-w-xl leading-relaxed ">
                         Passionate about crafting beautiful & functional web experiences. 
                         Skilled in React, TypeScript & Node.js — fast learner, eager to grow
                     </div>
@@ -37,11 +37,11 @@ const HeroSection = () => {
                     <div className="flex whitespace-nowrap gap-5">
                         <div className="flex items-center justify-center gap-1">
                             <MapPin width={15} height={15} className="text-orange-500"/>
-                            <h1 className="text-body/80 text-sm">Bangkok, Thailand</h1>
+                            <h1 className="text-body/80 text-[12px] md:text-sm">Bangkok, Thailand</h1>
                         </div>
                         <div className="flex items-center justify-center gap-1">
                             <Code width={15} height={15} className="text-orange-500"/>
-                            <h1 className="text-body/80 text-sm">Self-Taught Developer</h1>
+                            <h1 className="text-body/80 text-[12px] md:text-sm">Self-Taught Developer</h1>
                         </div>
                     </div>
                     {/* Button link  */}
