@@ -4,12 +4,12 @@ import LinkButtons from "../ui/LinkButtons"
 
 const HeroSection = () => {
     return (
-        <section id='home' className="relative min-h-screen overflow-hidden flex items-center md:px-8">
+        <section id='home' className="relative min-h-screen overflow-hidden flex items-center lg:px-8">
             {/* <div className="absolute top-1/4 left-1/3 -translate-x-1/2 w-80 h-80 rounded-full blur-3xl bg-primary"/> */}
             {/* Content */}
-            <div className=" container  relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
-                {/* leftside */}       
-                <div className="space-y-6 flex flex-col lg:items-start lg:text-start text-center items-center ">
+            <div className=" mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
+                {/* leftside */}
+                <div className="space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
                     {/* status***** */}
                     <div className="px-4 py-2  bg-surface/40 border-orange-500/50 dark:border-orange-700 border rounded-full w-fit">
                         <div className="text-primary-dark font-medium text-sm">
@@ -30,33 +30,45 @@ const HeroSection = () => {
                     </div>
                     {/* Discription */}
                     <div className="text-body/80 max-w-xl leading-relaxed ">
-                        Passionate about crafting beautiful & functional web experiences. 
+                        Passionate about crafting beautiful & functional web experiences.
                         Skilled in React, TypeScript & Node.js — fast learner, eager to grow
                     </div>
                     {/* detel mini */}
                     <div className="flex whitespace-nowrap gap-5">
                         <div className="flex items-center justify-center gap-1">
-                            <MapPin width={15} height={15} className="text-orange-500"/>
+                            <MapPin width={15} height={15} className="text-orange-500" />
                             <h1 className="text-body/80 text-[12px] md:text-sm">Bangkok, Thailand</h1>
                         </div>
                         <div className="flex items-center justify-center gap-1">
-                            <Code width={15} height={15} className="text-orange-500"/>
+                            <Code width={15} height={15} className="text-orange-500" />
                             <h1 className="text-body/80 text-[12px] md:text-sm">Self-Taught Developer</h1>
                         </div>
                     </div>
                     {/* Button link  */}
                     <div className="flex gap-3 items-center lg:justify-start justify-center flex-wrap ">
                         <div >
-                            
-                            <LinkButtons href="#"  icon={MoveRight} iconPosition="right" text="View Work" variant="primary" customStyle="py-4 px-10"/>
+
+                            <LinkButtons href="#" icon={MoveRight} iconPosition="right" text="View Work" variant="primary" customStyle="py-4 px-10" />
                         </div>
                         <div >
-                            <LinkButtons href="#" icon={Download} iconPosition="left" text="Download CV" variant="outline" customStyle="py-4 px-10 "/>
+                            <LinkButtons href="#" icon={Download} iconPosition="left" text="Download CV" variant="outline" customStyle="py-4 px-10 " />
                         </div>
                     </div>
 
                 </div>
-                
+                {/* Right Side */}
+                <div className="flex justify-center lg:justify-end order-1 lg:order-2 bg-red-200">
+                    <div className="relative w-90 h-90 md:w-100 md:h-100 bg-amber-200">
+                        {/* Glow */}
+                        <div className="absolute inset-0 rounded-full bg-linear-to-br from-orange-500 to-amber-400 blur-2xl opacity-25 scale-110" />
+                        {/* Border animation */}
+                        <div className=" absolute inset-5 sm:inset-0 w-80 h-80 sm:w-90 sm:h-90 md:w-100 md:h-100 rounded-full bg-transparent border-2 border-dashed border-surface/80 animate-spin [animation-duration:30s]"/>
+                        {/* Image Photo */}
+                            <div className="relative left-10 top-10 sm:left-5 sm:top-5 w-70 h-70 sm:w-80 sm:h-80 md:w-90 md:h-90 bg-background rounded-full">
+                            </div>
+                    </div>
+
+                </div>
 
             </div>
         </section>
