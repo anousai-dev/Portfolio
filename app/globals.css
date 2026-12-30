@@ -55,6 +55,9 @@
     --color-body: var(--body);
     --color-heading: var(--heading);
 
+
+    --breakpoint-xs: 20rem;
+
 }
 /* ________________________________________ */
 

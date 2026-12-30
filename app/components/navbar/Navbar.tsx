@@ -25,7 +25,7 @@ const Navbar = () => {
 
     useEffect(() => {
         const headlescroll = () => {
-            setScrolled(window.screenY > 40)
+            setScrolled(window.screenY > 20)
         }
 
         window.addEventListener("scroll", headlescroll)
@@ -41,7 +41,7 @@ const Navbar = () => {
     return (
         <>
             <nav className={`fixed top-0 left-0 w-full z-30 justify-center pt-4 sm:pt-5 px-2 select-none`}>
-                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-[90%] lg:w-[80%] mx-auto dark:border ${scrolled ? "border-accent" : "bg-white dark:bg-background/60 border-border/60 backdrop-blur-md shadow-lg"}`}>
+                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-full sm:w-[90%] lg:w-[80%] mx-auto border dark:border ${scrolled ? "border-accent" : "bg-white  dark:bg-background/60 border-border/60 backdrop-blur-md shadow-lg"}`}>
                     <div className="flex justify-between items-center px-4 lg:px-6 py-3">
                         {/* Logo Icon */}
                         <Logo />
