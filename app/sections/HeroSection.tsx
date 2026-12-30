@@ -9,7 +9,7 @@ const HeroSection = () => {
             {/* Content */}
             <div className=" mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
                 {/* leftside */}
-                <div className="space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
+                <div className="space-y-4 sm:space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
                     {/* status***** */}
                     <div className="px-4 py-2  bg-surface/40 border-orange-500/50 dark:border-orange-700 border rounded-full w-fit">
                         <div className="text-primary-dark font-medium text-sm">
@@ -17,27 +17,27 @@ const HeroSection = () => {
                         </div>
                     </div>
                     {/* Info */}
-                    <div className="flex flex-col gap-2 items-center lg:items-start">
+                    <div className="flex flex-col gap-1 sm:gap-2 items-center lg:items-start">
                         <h1 className="text-lg text-body/80">
                             Hi, I'm 👋
                         </h1>
                         <h2 className="font-medium bg-linear-to-br from-orange-500 to-amber-500 bg-clip-text text-transparent text-2xl w-fit ">
-                            Kat
+                            Kat Dev
                         </h2>
                         <h3 className="text-xl text-heading/90 font-medium">
                             Junior Web Developer
                         </h3>
                     </div>
                     {/* Discription */}
-                    <div className="text-body/80 max-w-xl leading-relaxed ">
+                    <div className="text-body/80 text-[16px]  p-2 sm:p-0 max-w-xl  leading-relaxed  ">
                         Passionate about crafting beautiful & functional web experiences.
-                        Skilled in React, TypeScript & Node.js — fast learner, eager to grow
+                        Skilled in React, TypeScript & Node.js — fast learner, eager to grow.
                     </div>
                     {/* detel mini */}
-                    <div className="flex whitespace-nowrap gap-5">
+                    <div className="flex whitespace-nowrap gap-3 sm:gap-5">
                         <div className="flex items-center justify-center gap-1">
                             <MapPin width={15} height={15} className="text-orange-500" />
-                            <h1 className="text-body/80 text-[12px] md:text-sm">Bangkok, Thailand</h1>
+                            <h1 className="text-body/80 text-[12px] sm:text-sm ">Bangkok, Thailand</h1>
                         </div>
                         <div className="flex items-center justify-center gap-1">
                             <Code width={15} height={15} className="text-orange-500" />
