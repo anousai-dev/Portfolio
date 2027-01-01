@@ -7,7 +7,7 @@ const HeroSection = () => {
         <section id='home' className="relative min-h-screen overflow-hidden flex items-center lg:px-8">
             {/* <div className="absolute top-1/4 left-1/3 -translate-x-1/2 w-80 h-80 rounded-full blur-3xl bg-primary"/> */}
             {/* Content */}
-            <div className=" mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
+            <div className=" mx-auto w-full lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
                 {/* leftside */}
                 <div className="space-y-4 sm:space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
                     {/* status***** */}
@@ -57,14 +57,15 @@ const HeroSection = () => {
 
                 </div>
                 {/* Right Side */}
-                <div className="flex justify-center lg:justify-end order-1 lg:order-2 bg-red-200">
-                    <div className="relative w-80 h-80 sm:w-100 sm:h-100 md:w-110 md:h-110 bg-amber-200">
+                <div className="flex justify-center lg:justify-end order-1 lg:order-2">
+                    <div className="relative w-80 h-80 sm:w-90 sm:h-90 md:w-100 md:h-100">
                         {/* Glow */}
                         <div className="absolute inset-0 rounded-full bg-linear-to-br from-orange-500 to-amber-400 blur-2xl opacity-25 scale-110" />
                         {/* Border animation */}
-                        <div className=" absolute inset-5 w-70 h-70 sm:w-90 sm:h-90 md:w-100 md:h-100 rounded-full bg-transparent border-2 border-dashed border-surface/80 animate-spin [animation-duration:30s]"/>
+                        <div className=" absolute inset-0 w-80 h-80 sm:w-90 sm:h-90 md:w-100 md:h-100  rounded-full bg-transparent border-2 border-dashed border-surface/80 animate-spin [animation-duration:30s]"/>
                         {/* Image Photo */}
-                            <div className="relative inset-10 w-60 h-60 sm:w-80 sm:h-80 md:w-90 md:h-90 bg-background rounded-full">
+                            <div className="relative inset-5 w-70 h-70 sm:w-80 sm:h-80 md:w-90 md:h-90  lg bg-background rounded-full border-4 border-white dark:border-gray-800 shadow-2xl shadow-orange-500/30 overflow-hidden ">
+                                <img src="/Images/Esther.png" alt="Profile" className="w-full h-full object-cover object-top "/>
                             </div>
                     </div>
 
