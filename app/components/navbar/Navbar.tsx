@@ -4,7 +4,7 @@ import { useEffect, useState } from "react"
 import Logo from "./Logo"
 import Link from "next/link"
 import LinkButtons from "@/app/ui/LinkButtons"
-import { Mail, Menu, X } from "lucide-react"
+import { Mail, Menu, Moon, Sun, X } from "lucide-react"
 import MobileNav from "./MobileNav"
 
 export const navLink = [
@@ -25,7 +25,7 @@ const Navbar = () => {
 
     useEffect(() => {
         const headlescroll = () => {
-            setScrolled(window.screenY > 20)
+            setScrolled(window.screenY > 40)
         }
 
         window.addEventListener("scroll", headlescroll)
@@ -41,7 +41,7 @@ const Navbar = () => {
     return (
         <>
             <nav className={`fixed top-0 left-0 w-full z-30 justify-center pt-4 sm:pt-5 px-2 select-none`}>
-                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-full sm:w-[90%] lg:w-[80%] mx-auto border dark:border ${scrolled ? "border-accent" : "bg-white  dark:bg-background/60 border-border/60 backdrop-blur-md shadow-lg"}`}>
+                <div className={`rounded-2xl lg:rounded-full transition-all duration-300 shadow-[0px_3px_15px_#0003] w-full sm:w-[90%] lg:w-[80%] mx-auto border ${scrolled ? "border-border/60 bg-background/80 backdrop-blur-xl shadow-lg" : "backdrop-blur-md bg-background/70 border-gray-200 dark:border-gray-800 "} `}>
                     <div className="flex justify-between items-center px-4 lg:px-6 py-3">
                         {/* Logo Icon */}
                         <Logo />
@@ -60,7 +60,7 @@ const Navbar = () => {
                         {/* TH mode and DarkMode */}
                         <div className="flex justify-center items-center gap-2 max-w-[59%]">
                             <button className="btn-iconTogle">TH</button>
-                            <button className="btn-iconTogle" onClick={()=>setDarkMode(!darkMode)}>Mode</button>
+                            <button className="btn-iconTogle" onClick={()=>setDarkMode(!darkMode)}>{darkMode ? <Sun className="w-5 h-5"/> : <Moon className="w-5 h-5"/>}</button>
                             {/* Button Link Hire me */}
                             <div className="hidden md:block">
                                 <LinkButtons href="#" text="Hire Me" variant="primary" icon={Mail} iconPosition="left" rounded />
@@ -78,7 +78,7 @@ const Navbar = () => {
                     </div>
                     {
                         navMenu ? <div className={`overflow-hidden lg:hidden`}>
-                        <MobileNav navMenu={navMenu} />
+                        <MobileNav navMenu={navMenu} scrolled={scrolled} />
                     </div>  : ""
                     }
                                       
