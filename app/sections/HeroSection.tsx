@@ -9,7 +9,7 @@ const HeroSection = () => {
             {/* Content */}
             <div className=" mx-auto w-full lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 justify-center items-center ">
                 {/* leftside */}
-                <div className="space-y-4 sm:space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
+                <div className="space-y-4 sm:space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center h-full ">
                     {/* status */}
                     <div className="flex gap-1 px-4 py-2  bg-surface/40 border-orange-500/50 dark:border-orange-700 border rounded-full w-fit">
                         {/* Status Ping */}
@@ -62,7 +62,7 @@ const HeroSection = () => {
 
                 </div>
                 {/* Right Side */}
-                <div className="flex justify-center lg:justify-end order-1 lg:order-2 select-none">
+                <div className="flex justify-center lg:justify-end order-1 lg:order-2 select-none ">
                     <div className="relative w-80 h-80 sm:w-90 sm:h-90 md:w-100 md:h-100">
                         {/* Glow */}
                         <div className="absolute inset-0 rounded-full bg-linear-to-br from-orange-500 to-amber-400 blur-2xl opacity-25 scale-110" />
