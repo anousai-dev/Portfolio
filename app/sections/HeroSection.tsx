@@ -11,14 +11,14 @@ const HeroSection = () => {
                 {/* leftside */}
                 <div className="space-y-4 sm:space-y-6 flex flex-col order-2 lg:order-1 lg:items-start lg:text-start text-center items-center ">
                     {/* status***** */}
-                    <div className="px-4 py-2  bg-surface/40 border-orange-500/50 dark:border-orange-700 border rounded-full w-fit">
+                    <div className="px-4 py-2  bg-surface/40 border border-border rounded-full w-fit">
                         <div className="text-primary-dark font-medium text-sm">
                             Open to Opportunities
                         </div>
                     </div>
                     {/* Info */}
                     <div className="flex flex-col gap-1 sm:gap-2 items-center lg:items-start">
-                        <h1 className="text-lg text-body/80">
+                        <h1 className="text-lg text-body/80 font-medium sm:text-xl">
                             Hi, I'm 👋
                         </h1>
                         <h2 className="font-medium bg-linear-to-br from-orange-500 to-amber-500 bg-clip-text text-transparent text-2xl w-fit ">
@@ -29,7 +29,7 @@ const HeroSection = () => {
                         </h3>
                     </div>
                     {/* Discription */}
-                    <div className="text-body/80 text-[16px]  p-2 sm:p-0 max-w-xl  leading-relaxed  ">
+                    <div className="text-description text-[16px]  p-2 sm:p-0 max-w-xl  leading-relaxed  ">
                         Passionate about crafting beautiful & functional web experiences.
                         Skilled in React, TypeScript & Node.js — fast learner, eager to grow.
                     </div>
